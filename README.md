@@ -35,9 +35,9 @@ easier for everyone, and I try to [teach it](https://imtani.dev/writing/rise-and
 |---|---|---|
 | API Gateway | 100% | 132 ms |
 | Aptos Relayer | 99.92% | 607 ms |
-| Avalanche Bundler | 98.26% | 1060 ms |
+| Avalanche Bundler | 98.27% | 1058 ms |
 
-<sub>Mainnet only. Updated 08 Dec 2026, 18:33 UTC.</sub>
+<sub>Mainnet only. Updated 09 Dec 2026, 11:29 UTC.</sub>
 <!-- STATUS:END -->
 
 <!-- <sub>There is a door here. It is unlocked. [Go on, then.](https://github.com/ImTani/imTani/blob/main/rooms/hall.md)</sub> -->
