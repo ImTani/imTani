@@ -34,10 +34,10 @@ easier for everyone, and I try to [teach it](https://imtani.dev/writing/rise-and
 | Service | Uptime (all-time) | Response |
 |---|---|---|
 | API Gateway | 100% | 132 ms |
-| Aptos Relayer | 99.93% | 620 ms |
-| Avalanche Bundler | 98.45% | 1034 ms |
+| Aptos Relayer | 99.93% | 621 ms |
+| Avalanche Bundler | 98.46% | 1033 ms |
 
-<sub>Mainnet only. Updated 30 Dec 2026, 19:36 UTC.</sub>
+<sub>Mainnet only. Updated 31 Dec 2026, 06:28 UTC.</sub>
 <!-- STATUS:END -->
 
 <!-- <sub>There is a door here. It is unlocked. [Go on, then.](https://github.com/ImTani/imTani/blob/main/rooms/hall.md)</sub> -->
